@@ -7643,9 +7643,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SimplePlayerController
   moveSpeed: 5
+  acceleration: 18
+  deceleration: 24
   gravity: -9.81
+  lockCursorOnStart: 1
   cameraTransform: {fileID: 682525806}
   mouseSensitivity: 1
+  mouseSmoothTime: 0.035
+  maxPitchAngle: 80
 --- !u!143 &430821850
 CharacterController:
   m_ObjectHideFlags: 0
@@ -12891,7 +12896,7 @@ Transform:
   m_GameObject: {fileID: 472506994}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 48, y: 3, z: 14.3}
+  m_LocalPosition: {x: 48, y: 3, z: 14}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -18324,7 +18329,7 @@ Transform:
   m_GameObject: {fileID: 535620478}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 60, y: 3, z: 14.3}
+  m_LocalPosition: {x: 60, y: 3, z: 14}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -24835,6 +24840,7 @@ MonoBehaviour:
   locationA: {fileID: 2101398074}
   locationB: {fileID: 1961287326}
   useLocationOptimization: 1
+  enableDebugHotkeys: 1
   currentLocation: 0
 --- !u!4 &778863158
 Transform:
@@ -29639,7 +29645,7 @@ Transform:
   m_GameObject: {fileID: 1863717078}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 72, y: 3, z: 14.3}
+  m_LocalPosition: {x: 72, y: 3, z: 14}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
